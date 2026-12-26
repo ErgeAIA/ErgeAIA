@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#3a1c10"/>
+      <stop offset="55%" stop-color="#241512"/>
+      <stop offset="100%" stop-color="#1a0f0c"/>
+    </radialGradient>
+    <linearGradient id="brand" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffb638"/>
+      <stop offset="55%" stop-color="#ff6a2b"/>
+      <stop offset="100%" stop-color="#c23e12"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <g fill="#ffe9dc">
+    <circle cx="120" cy="90" r="2" opacity="0.7"/><circle cx="300" cy="60" r="1.5" opacity="0.5"/>
+    <circle cx="520" cy="110" r="2" opacity="0.6"/><circle cx="760" cy="70" r="1.5" opacity="0.5"/>
+    <circle cx="980" cy="120" r="2" opacity="0.7"/><circle cx="1100" cy="70" r="1.5" opacity="0.5"/>
+    <circle cx="180" cy="520" r="1.5" opacity="0.5"/><circle cx="1020" cy="540" r="2" opacity="0.6"/>
+    <circle cx="860" cy="500" r="1.5" opacity="0.4"/><circle cx="380" cy="560" r="1.5" opacity="0.4"/>
+  </g>
+  <text x="64" y="72" font-family="monospace" font-size="26" fill="#e6b49a">ergeaia.github.io</text>
+  <text x="1136" y="72" text-anchor="end" font-family="monospace" font-size="24" fill="#c08a6e">关于我 · 作品 · 文章 · 宝库 · 联系</text>
+  <text x="600" y="268" text-anchor="middle" font-family="Georgia, 'Noto Serif SC', serif" font-weight="700" font-size="104" fill="url(#brand)">宝藏二哥AIA</text>
+  <text x="600" y="352" text-anchor="middle" font-family="'Noto Serif SC', serif" font-weight="700" font-size="54" fill="#ffe9dc">我先替你试一遍 AI</text>
+  <text x="600" y="424" text-anchor="middle" font-family="sans-serif" font-size="29" fill="#e6b49a">我也是个普通人。工具、教程、整合包，我先试一遍，踩过的坑你不必再踩</text>
+  <g font-family="sans-serif" font-size="26">
+    <rect x="420" y="470" width="168" height="56" rx="28" fill="#ff6a2b"/>
+    <text x="504" y="507" text-anchor="middle" fill="#1a0f0c" font-weight="700">探索作品</text>
+    <rect x="612" y="470" width="168" height="56" rx="28" fill="none" stroke="#ff8047" stroke-width="2"/>
+    <text x="696" y="507" text-anchor="middle" fill="#ffb638">阅读文章</text>
+  </g>
+</svg>
