@@ -3,7 +3,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=ff6a2b&center=true&vCenter=true&lines=%E6%88%91%E5%85%88%E6%9B%BF%E4%BD%A0%E8%AF%95%E4%B8%80%E9%81%8D%20AI%20%7C%20%E6%88%91%E8%B5%B0%E8%BF%87%E7%9A%84%E5%BC%AF%E8%B7%AF%EF%BC%8C%E4%BD%A0%E4%B8%8D%E5%BF%85%E5%86%8D%E8%B5%B0)](https://github.com/ErgeAIA)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=f2570f&center=true&vCenter=true&lines=%E6%88%91%E5%85%88%E6%9B%BF%E4%BD%A0%E8%AF%95%E4%B8%80%E9%81%8D%20AI%20%7C%20%E6%88%91%E8%B5%B0%E8%BF%87%E7%9A%84%E5%BC%AF%E8%B7%AF%EF%BC%8C%E4%BD%A0%E4%B8%8D%E5%BF%85%E5%86%8D%E8%B5%B0)](https://github.com/ErgeAIA)
 
 <br/>
 
@@ -14,14 +14,14 @@
 <br/>
 
 <!-- ===== 区块2：社交徽章 ===== -->
-<!-- 统一 for-the-badge 风格，配色取自 opensquilla/ember 主题 -->
+<!-- 统一 for-the-badge 风格，配色取自 ThemeVault 夜灯（erge/dark） -->
 
 <div align="center">
 
-[![BILIBILI](https://img.shields.io/badge/BILIBILI-宝藏二哥AIA-ff6a2b?style=for-the-badge&logo=bilibili&logoColor=white)](https://space.bilibili.com/67221461)
-[![ZHIHU](https://img.shields.io/badge/ZHIHU-宝藏二哥AIA-c23e12?style=for-the-badge&logo=zhihu&logoColor=white)](https://www.zhihu.com/people/meli55a/posts)
+[![BILIBILI](https://img.shields.io/badge/BILIBILI-宝藏二哥AIA-f2570f?style=for-the-badge&logo=bilibili&logoColor=white)](https://space.bilibili.com/67221461)
+[![ZHIHU](https://img.shields.io/badge/ZHIHU-宝藏二哥AIA-9e3a08?style=for-the-badge&logo=zhihu&logoColor=white)](https://www.zhihu.com/people/meli55a/posts)
 [![WECHAT](https://img.shields.io/badge/WECHAT-宝藏二哥AIA-7fd66a?style=for-the-badge&logo=wechat&logoColor=white)](mailto:ergeaia@gmail.com)
-[![EMAIL](https://img.shields.io/badge/EMAIL-ergeaia@gmail.com-c23e12?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ergeaia@gmail.com)
+[![EMAIL](https://img.shields.io/badge/EMAIL-ergeaia@gmail.com-9e3a08?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ergeaia@gmail.com)
 
 </div>
 
@@ -55,7 +55,7 @@
 
 本地优先的 AI 创作者工作台：统一管理技能、提示词、MCP、ComfyUI 工作流，一键分发到 54+ Agent。
 
-![Downloads](https://img.shields.io/github/downloads/ErgeAIA/updates-dist/total?style=for-the-badge&color=ffb638)
+![Downloads](https://img.shields.io/github/downloads/ErgeAIA/updates-dist/total?style=for-the-badge&color=ffb380)
 
 </td>
 <td width="50%">
@@ -64,8 +64,8 @@
 
 Vibe Coding 指南站点：专注产品设计、把实现交给 AI，落地为可浏览的组件库 + 概念库。
 
-![Stars](https://img.shields.io/github/stars/ErgeAIA/xieyi?style=for-the-badge&color=ff6a2b)
-![Updated](https://img.shields.io/github/last-commit/ErgeAIA/xieyi?style=for-the-badge&color=c23e12)
+![Stars](https://img.shields.io/github/stars/ErgeAIA/xieyi?style=for-the-badge&color=f2570f)
+![Updated](https://img.shields.io/github/last-commit/ErgeAIA/xieyi?style=for-the-badge&color=9e3a08)
 
 </td>
 </tr>
@@ -76,9 +76,9 @@ Vibe Coding 指南站点：专注产品设计、把实现交给 AI，落地为�
 
 基于 Tauri 2 + React 19 的 Markdown 桌面阅读器，主打极致渲染与丝滑阅读。
 
-![Stars](https://img.shields.io/github/stars/ErgeAIA/ErgeMD?style=for-the-badge&color=ff6a2b)
-![Updated](https://img.shields.io/github/last-commit/ErgeAIA/ErgeMD?style=for-the-badge&color=c23e12)
-![Downloads](https://img.shields.io/github/downloads/ErgeAIA/ErgeMD/total?style=for-the-badge&color=ffb638)
+![Stars](https://img.shields.io/github/stars/ErgeAIA/ErgeMD?style=for-the-badge&color=f2570f)
+![Updated](https://img.shields.io/github/last-commit/ErgeAIA/ErgeMD?style=for-the-badge&color=9e3a08)
+![Downloads](https://img.shields.io/github/downloads/ErgeAIA/ErgeMD/total?style=for-the-badge&color=ffb380)
 
 </td>
 <td width="50%">
@@ -87,9 +87,9 @@ Vibe Coding 指南站点：专注产品设计、把实现交给 AI，落地为�
 
 跨平台文件哈希校验工具（Tauri 2 + Rust + React），本地优先、零上传、极速批量校验。
 
-![Stars](https://img.shields.io/github/stars/ErgeAIA/ErgeHash?style=for-the-badge&color=ff6a2b)
-![Updated](https://img.shields.io/github/last-commit/ErgeAIA/ErgeHash?style=for-the-badge&color=c23e12)
-![Downloads](https://img.shields.io/github/downloads/ErgeAIA/ErgeHash/total?style=for-the-badge&color=ffb638)
+![Stars](https://img.shields.io/github/stars/ErgeAIA/ErgeHash?style=for-the-badge&color=f2570f)
+![Updated](https://img.shields.io/github/last-commit/ErgeAIA/ErgeHash?style=for-the-badge&color=9e3a08)
+![Downloads](https://img.shields.io/github/downloads/ErgeAIA/ErgeHash/total?style=for-the-badge&color=ffb380)
 
 </td>
 </tr>
@@ -100,9 +100,9 @@ Vibe Coding 指南站点：专注产品设计、把实现交给 AI，落地为�
 
 二哥免费软件及资源更新：AI Vault、ErgeMD 等作品的统一下载与更新入口。
 
-![Stars](https://img.shields.io/github/stars/ErgeAIA/updates-dist?style=for-the-badge&color=ff6a2b)
-![Updated](https://img.shields.io/github/last-commit/ErgeAIA/updates-dist?style=for-the-badge&color=c23e12)
-![Downloads](https://img.shields.io/github/downloads/ErgeAIA/updates-dist/total?style=for-the-badge&color=ffb638)
+![Stars](https://img.shields.io/github/stars/ErgeAIA/updates-dist?style=for-the-badge&color=f2570f)
+![Updated](https://img.shields.io/github/last-commit/ErgeAIA/updates-dist?style=for-the-badge&color=9e3a08)
+![Downloads](https://img.shields.io/github/downloads/ErgeAIA/updates-dist/total?style=for-the-badge&color=ffb380)
 
 </td>
 <td width="50%">
@@ -111,8 +111,8 @@ Vibe Coding 指南站点：专注产品设计、把实现交给 AI，落地为�
 
 一键拉起 Claude Code 工作环境（Windows PowerShell），可选部署 hooks 工作流。
 
-![Stars](https://img.shields.io/github/stars/ErgeAIA/claude-code-bootstrap?style=for-the-badge&color=ff6a2b)
-![Updated](https://img.shields.io/github/last-commit/ErgeAIA/claude-code-bootstrap?style=for-the-badge&color=c23e12)
+![Stars](https://img.shields.io/github/stars/ErgeAIA/claude-code-bootstrap?style=for-the-badge&color=f2570f)
+![Updated](https://img.shields.io/github/last-commit/ErgeAIA/claude-code-bootstrap?style=for-the-badge&color=9e3a08)
 
 </td>
 </tr>
@@ -137,8 +137,8 @@ Vibe Coding 指南站点：专注产品设计、把实现交给 AI，落地为�
 
 **[个人主页](https://ergeaia.github.io/)** —— 我先替你试一遍 AI<br/>
 独立开发者 · AI 工具作者 · B 站 UP 主<br/><br/>
-[![进入主页](https://img.shields.io/badge/进入主页-宝藏二哥AIA-ff6a2b?style=for-the-badge)](https://ergeaia.github.io/)
-[![GitHub](https://img.shields.io/badge/GitHub-ErgeAIA-4a2c22?style=for-the-badge&logo=github&logoColor=ffb638)](https://github.com/ErgeAIA)
+[![进入主页](https://img.shields.io/badge/进入主页-宝藏二哥AIA-f2570f?style=for-the-badge)](https://ergeaia.github.io/)
+[![GitHub](https://img.shields.io/badge/GitHub-ErgeAIA-3a342d?style=for-the-badge&logo=github&logoColor=ffb380)](https://github.com/ErgeAIA)
 
 </td>
 <td width="50%" valign="top">
@@ -152,8 +152,8 @@ Vibe Coding 指南站点：专注产品设计、把实现交给 AI，落地为�
 **[写意 Xieyi](https://ergeaia.github.io/xieyi/)** —— 以意运码，码落而器成<br/>
 用准确术语讲清组件与需求，让 AI 写出能直接交付的界面<br/><br/>
 概念 27 · 提示词 55 · 组件 67 · 词条 216 · 示例 42<br/><br/>
-[![访问站点](https://img.shields.io/badge/访问站点-写意-ff6a2b?style=for-the-badge)](https://ergeaia.github.io/xieyi/)
-[![GitHub](https://img.shields.io/badge/GitHub-xieyi-4a2c22?style=for-the-badge&logo=github&logoColor=ffb638)](https://github.com/ErgeAIA/xieyi)
+[![访问站点](https://img.shields.io/badge/访问站点-写意-f2570f?style=for-the-badge)](https://ergeaia.github.io/xieyi/)
+[![GitHub](https://img.shields.io/badge/GitHub-xieyi-3a342d?style=for-the-badge&logo=github&logoColor=ffb380)](https://github.com/ErgeAIA/xieyi)
 
 </td>
 </tr>
@@ -180,14 +180,14 @@ Vibe Coding 指南站点：专注产品设计、把实现交给 AI，落地为�
 <div align="center">
 
 ![Claude](https://img.shields.io/badge/Claude-D97706?style=for-the-badge&logo=anthropic&logoColor=white)
-![Cursor](https://img.shields.io/badge/Cursor-ff6a2b?style=for-the-badge)
-![Trae](https://img.shields.io/badge/Trae-c23e12?style=for-the-badge)
-![Qoder](https://img.shields.io/badge/Qoder-ff6a2b?style=for-the-badge)
-![CodeBuddy](https://img.shields.io/badge/CodeBuddy-ff8047?style=for-the-badge)
-![DeepSeek%20Harness](https://img.shields.io/badge/DeepSeek%20Harness-c23e12?style=for-the-badge&logo=deepseek&logoColor=white)
-![Open%20Code](https://img.shields.io/badge/Open%20Code-ffb638?style=for-the-badge)
-![Codex](https://img.shields.io/badge/Codex-ff8047?style=for-the-badge)
-![ComfyUI](https://img.shields.io/badge/ComfyUI-ff6a2b?style=for-the-badge)
+![Cursor](https://img.shields.io/badge/Cursor-f2570f?style=for-the-badge)
+![Trae](https://img.shields.io/badge/Trae-9e3a08?style=for-the-badge)
+![Qoder](https://img.shields.io/badge/Qoder-f2570f?style=for-the-badge)
+![CodeBuddy](https://img.shields.io/badge/CodeBuddy-c2460b?style=for-the-badge)
+![DeepSeek%20Harness](https://img.shields.io/badge/DeepSeek%20Harness-9e3a08?style=for-the-badge&logo=deepseek&logoColor=white)
+![Open%20Code](https://img.shields.io/badge/Open%20Code-ffb380?style=for-the-badge)
+![Codex](https://img.shields.io/badge/Codex-c2460b?style=for-the-badge)
+![ComfyUI](https://img.shields.io/badge/ComfyUI-f2570f?style=for-the-badge)
 
 </div>
 
@@ -241,10 +241,11 @@ Vibe Coding 指南站点：专注产品设计、把实现交给 AI，落地为�
   {座右铭}          → "生命不息，折腾不止"
   {Slogan}          → "我先替你试一遍 AI"
 
-  品牌色（唯一权威来源：ThemeVault themes/opensquilla/ember/palette.md）：
-  主 #ff6a2b / hover #ff8047 / deep #c23e12 / secondary #ffb638
-  ok #7fd66a / bg #1a0f0c / card #241512
-  文本 #ffe9dc / muted #e6b49a / dim #c08a6e
+  品牌色（唯一权威来源：ThemeVault 001/002「夜灯晨光」themes/erge/dark 与 light）：
+  夜灯 主 #f2570f / hover #c2460b / deep #9e3a08 / secondary #ffb380
+  bg #16120e / card #241f1b / 文本 #ede4d8 / muted #c0b7a9 / dim #a39d93
+  晨光 主 #ff6a2b / bg #faf1e9 / 文本 #171614
+  ember 已弃用（2026-12-26），不得再用
   旧色 #00D4FF / #A855F7 / #0A1628 / #FF8000 已于 2026-10-06 全部退役，不得再用
 
   维护提示：
