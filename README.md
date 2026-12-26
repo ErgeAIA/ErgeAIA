@@ -120,29 +120,53 @@ Vibe Coding 指南站点：专注产品设计、把实现交给 AI，落地为�
 
 <br/>
 
-<!-- ===== 区块5：数据 ===== -->
-<!-- 三联卡：统计 / 仓库语言 / 提交语言（语言用甜甜圈图，比横向条形更易读） -->
-<!-- 配色由该服务 theme 固定，无法锁定 ember 色板，是全页唯一色系例外 -->
-<!-- streak 卡由 .github/workflows/streak.yml 定时抓取到 dist 分支，theme=custom 锁 ember 色 -->
+<!-- ===== 区块5：站点（双列，紧跟精选项目） ===== -->
+<!-- 整站截图当封面：读者不点进去也能看到站点长什么样 -->
+<!-- 截图为人工快照，站点改版后需手动重截；两站均无 og:image，无法用站点 OG 图替代 -->
 
-## 📊 数据
+## 📝 站点
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ErgeAIA&theme=date_night" width="33%" alt="GitHub Stats" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ErgeAIA&theme=date_night" width="33%" alt="Top Languages by Repo" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ErgeAIA&theme=date_night" width="33%" alt="Top Languages by Commit" />
+### 个人主页 · 宝藏二哥AIA
+
+<a href="https://ergeaia.github.io/">
+  <img src="assets/site-preview.png" width="100%" alt="个人主页预览" />
+</a>
+
+**[个人主页](https://ergeaia.github.io/)** —— 我先替你试一遍 AI<br/>
+独立开发者 · AI 工具作者 · B 站 UP 主<br/><br/>
+[![进入主页](https://img.shields.io/badge/进入主页-宝藏二哥AIA-ff6a2b?style=for-the-badge)](https://ergeaia.github.io/)
+[![GitHub](https://img.shields.io/badge/GitHub-ErgeAIA-4a2c22?style=for-the-badge&logo=github&logoColor=ffb638)](https://github.com/ErgeAIA)
+
+</td>
+<td width="50%" valign="top">
+
+### 写意 · Vibe Coding 参考
+
+<a href="https://ergeaia.github.io/xieyi/">
+  <img src="assets/xieyi-preview.png" width="100%" alt="写意站点预览" />
+</a>
+
+**[写意 Xieyi](https://ergeaia.github.io/xieyi/)** —— 以意运码，码落而器成<br/>
+用准确术语讲清组件与需求，让 AI 写出能直接交付的界面<br/><br/>
+概念 27 · 提示词 55 · 组件 67 · 词条 216 · 示例 42<br/><br/>
+[![访问站点](https://img.shields.io/badge/访问站点-写意-ff6a2b?style=for-the-badge)](https://ergeaia.github.io/xieyi/)
+[![GitHub](https://img.shields.io/badge/GitHub-xieyi-4a2c22?style=for-the-badge&logo=github&logoColor=ffb638)](https://github.com/ErgeAIA/xieyi)
+
+</td>
+</tr>
+</table>
+
 <br/>
-<img src="https://raw.githubusercontent.com/ErgeAIA/ErgeAIA/dist/streak.svg" width="100%" alt="GitHub 贡献连续天数" />
 
-</div>
-
-<br/>
-
-<!-- ===== 区块6：技能与工具 ===== -->
+<!-- ===== 区块6：工具与数据（压缩版：图标墙 + streak + 贪吃蛇） ===== -->
 <!-- 技术栈用 skillicons 图标墙；AI 工具 skillicons 未收录，保留 shields.io 徽章 -->
+<!-- streak 与贪吃蛇均引用 dist 分支；产物缺失时跑 gh workflow run snake.yml / streak.yml -->
 
-## 🛠️ 技能与工具
+## 🛠️ 工具与数据
 
 **技术栈**
 
@@ -151,8 +175,6 @@ Vibe Coding 指南站点：专注产品设计、把实现交给 AI，落地为�
 <img src="https://skillicons.dev/icons?i=tauri,rust,react,vite,typescript,python,nodejs,html,css,javascript&perline=10" alt="技术栈" />
 
 </div>
-
-<br/>
 
 **AI 工具**
 
@@ -172,88 +194,29 @@ Vibe Coding 指南站点：专注产品设计、把实现交给 AI，落地为�
 
 <br/>
 
-<!-- ===== 区块7：GitHub 活动 ===== -->
-<!-- 贪吃蛇贡献图：由 .github/workflows/snake.yml 定时生成并推送到 dist 分支 -->
-<!-- 用 <picture> 跟随 GitHub 深/浅色主题切换；配色取自 opensquilla/ember 主题 -->
-
-## 🐍 GitHub 活动
-
 <div align="center">
+
+<img src="https://raw.githubusercontent.com/ErgeAIA/ErgeAIA/dist/streak.svg" width="80%" alt="GitHub 贡献连续天数" />
+
+<br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ErgeAIA/ErgeAIA/dist/github-contribution-grid-snake-dark.svg?v=2">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ErgeAIA/ErgeAIA/dist/github-contribution-grid-snake.svg?v=2">
-  <img alt="GitHub 贡献贪吃蛇动画" src="https://raw.githubusercontent.com/ErgeAIA/ErgeAIA/dist/github-contribution-grid-snake.svg?v=2" width="100%">
+  <img alt="GitHub 贡献贪吃蛇动画" src="https://raw.githubusercontent.com/ErgeAIA/ErgeAIA/dist/github-contribution-grid-snake.svg?v=2" width="80%">
 </picture>
 
 </div>
 
 <br/>
 
-<!-- ===== 区块8：站点 ===== -->
-<!-- 整站截图当封面：读者不点进去也能看到站点长什么样 -->
-<!-- 截图为人工快照，站点改版后需手动重截；两站均无 og:image，无法用站点 OG 图替代 -->
-
-## 📝 站点
-
-### 个人主页 · 宝藏二哥AIA
-
-<p align="center">
-  <a href="https://ergeaia.github.io/">
-    <img src="assets/site-preview.png" width="100%" alt="个人主页预览" />
-  </a>
-</p>
-
-<div align="center">
-
-**[个人主页](https://ergeaia.github.io/)** —— 我先替你试一遍 AI<br/>
-独立开发者 · AI 工具作者 · B 站 UP 主<br/><br/>
-[![进入主页](https://img.shields.io/badge/进入主页-宝藏二哥AIA-ff6a2b?style=for-the-badge)](https://ergeaia.github.io/)
-[![GitHub](https://img.shields.io/badge/GitHub-ErgeAIA-4a2c22?style=for-the-badge&logo=github&logoColor=ffb638)](https://github.com/ErgeAIA)
-
-</div>
-
-<br/>
-
-### 写意 · Vibe Coding 参考
-
-<p align="center">
-  <a href="https://ergeaia.github.io/xieyi/">
-    <img src="assets/xieyi-preview.png" width="100%" alt="写意站点预览" />
-  </a>
-</p>
-
-<div align="center">
-
-**[写意 Xieyi](https://ergeaia.github.io/xieyi/)** —— 以意运码，码落而器成<br/>
-用准确术语讲清组件与需求，让 AI 写出能直接交付的界面<br/><br/>
-概念 27 · 提示词 55 · 组件 67 · 词条 216 · 示例 42<br/><br/>
-[![访问站点](https://img.shields.io/badge/访问站点-写意-ff6a2b?style=for-the-badge)](https://ergeaia.github.io/xieyi/)
-[![GitHub](https://img.shields.io/badge/GitHub-xieyi-4a2c22?style=for-the-badge&logo=github&logoColor=ffb638)](https://github.com/ErgeAIA/xieyi)
-
-</div>
-
-<br/>
-
-<!-- ===== 区块9：座右铭 / 品牌语录 ===== -->
+<!-- ===== 区块7：座右铭 / 品牌语录 ===== -->
 
 <div align="center">
 
 > *"我走过的弯路，你不必再走！"*
 >
 > —— 宝藏二哥AIA
-
-</div>
-
-<br/>
-
-<!-- ===== 区块10：访问计数 ===== -->
-<!-- v=2 是防缓存参数：GitHub camo 代理会缓存拉取失败的结果，改配色后 URL 变了但
-     camo 仍可能命中旧失败缓存，加一个版本参数可强制其重新拉取。该服务会忽略未知参数 -->
-
-<div align="center">
-
-![Visitors](https://visitor-badge.laobi.icu/badge?page_id=ErgeAIA.ErgeAIA&left_color=1a0f0c&right_color=ff6a2b&v=2)
 
 </div>
 
@@ -286,12 +249,10 @@ Vibe Coding 指南站点：专注产品设计、把实现交给 AI，落地为�
   旧色 #00D4FF / #A855F7 / #0A1628 / #FF8000 已于 2026-10-06 全部退役，不得再用
 
   维护提示：
-  - 区块5 三联卡 / 区块6 图标墙 改 URL 或 id 前必须先在浏览器实测渲染（skillicons 未收录的 id 静默不显示；shields.io 的 logo= 用错 slug 同样静默不显示）
-  - 三联卡用 theme=date_night：其底色 #170f0c 与品牌 --bg #1a0f0c 几乎一致，是该服务里与 ember 最协调的主题。改主题前先比对底色
-  - 该服务有速率限制，短时间并发请求多张卡会返回 ERROR!!! 卡片。预览时逐张请求、之间留间隔
-  - 区块5 streak 要通栏需两侧同时满足：生成端 card_width=1000（在 streak.yml 里）+ 展示端 width="100%"（在这里）。只改一侧会退回约 1.7 栏宽
-  - 区块5 streak 与 区块7 贪吃蛇均引用 dist 分支；产物缺失时跑 gh workflow run snake.yml / streak.yml
-  - 区块7 贪吃蛇的 ?v=2 是防缓存参数：snk 颜色参数修正后 URL 不变，camo 会继续供旧图。改了配色就把 v 往上加
-  - 区块8 的 assets/*.png 为人工快照，站点改版后必须手动重截覆盖
-  - 区块8 的内容数字（概念/提示词/组件/词条/示例）随站点更新会过期
+  - 2026-12-26 重排：站点区上移至精选项目后并改双列；删除数据三联卡与访问计数；streak/贪吃蛇缩至 80% 并与技能区合并为「工具与数据」。原则：转化内容往上、装饰压缩
+  - 区块6 图标墙 改 URL 或 id 前必须先在浏览器实测渲染（skillicons 未收录的 id 静默不显示；shields.io 的 logo= 用错 slug 同样静默不显示）
+  - 区块6 streak 与贪吃蛇均引用 dist 分支；产物缺失时跑 gh workflow run snake.yml / streak.yml
+  - 贪吃蛇的 ?v=2 是防缓存参数：snk 颜色参数修正后 URL 不变，camo 会继续供旧图。改了配色就把 v 往上加
+  - 区块5 的 assets/*.png 为人工快照，站点改版后必须手动重截覆盖
+  - 区块5 的内容数字（概念/提示词/组件/词条/示例）随站点更新会过期
 -->
