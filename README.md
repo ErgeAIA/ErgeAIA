@@ -121,8 +121,7 @@ Vibe Coding 指南站点：专注产品设计、把实现交给 AI，落地为�
 <br/>
 
 <!-- ===== 区块5：站点（双列，紧跟精选项目） ===== -->
-<!-- 整站截图当封面：读者不点进去也能看到站点长什么样 -->
-<!-- 截图为人工快照，站点改版后需手动重截；两站均无 og:image，无法用站点 OG 图替代 -->
+<!-- 站点封面为 SVG 矢量图（assets/*.svg）：改文案只改 SVG 文字，不再手动重截；旧 PNG 快照保留在 assets/ 未删 -->
 
 ## 📝 站点
 
@@ -133,7 +132,7 @@ Vibe Coding 指南站点：专注产品设计、把实现交给 AI，落地为�
 ### 个人主页 · 宝藏二哥AIA
 
 <a href="https://ergeaia.github.io/">
-  <img src="assets/site-preview.png" width="100%" alt="个人主页预览" />
+  <img src="assets/site-preview.svg" width="100%" alt="个人主页预览" />
 </a>
 
 **[个人主页](https://ergeaia.github.io/)** —— 我先替你试一遍 AI<br/>
@@ -147,7 +146,7 @@ Vibe Coding 指南站点：专注产品设计、把实现交给 AI，落地为�
 ### 写意 · Vibe Coding 参考
 
 <a href="https://ergeaia.github.io/xieyi/">
-  <img src="assets/xieyi-preview.png" width="100%" alt="写意站点预览" />
+  <img src="assets/xieyi-preview.svg" width="100%" alt="写意站点预览" />
 </a>
 
 **[写意 Xieyi](https://ergeaia.github.io/xieyi/)** —— 以意运码，码落而器成<br/>
@@ -253,6 +252,6 @@ Vibe Coding 指南站点：专注产品设计、把实现交给 AI，落地为�
   - 区块6 图标墙 改 URL 或 id 前必须先在浏览器实测渲染（skillicons 未收录的 id 静默不显示；shields.io 的 logo= 用错 slug 同样静默不显示）
   - 区块6 streak 与贪吃蛇均引用 dist 分支；产物缺失时跑 gh workflow run snake.yml / streak.yml
   - 贪吃蛇的 ?v=2 是防缓存参数：snk 颜色参数修正后 URL 不变，camo 会继续供旧图。改了配色就把 v 往上加
-  - 区块5 的 assets/*.png 为人工快照，站点改版后必须手动重截覆盖
+  - 区块5 的 assets/*.svg 为矢量封面，站点文案变更时改 SVG 文字即可；旧 assets/*.png 快照已停用保留
   - 区块5 的内容数字（概念/提示词/组件/词条/示例）随站点更新会过期
 -->
