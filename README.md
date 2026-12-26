@@ -3,11 +3,11 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=ff6a2b&center=true&vCenter=true&lines=AI+%E4%B8%8D%E8%AF%A5%E6%9C%89%E9%97%A8%E6%A7%9B+%7C+%E6%88%91%E4%B8%BA%E4%BA%BA%E4%BA%BA++%E4%BA%BA%E4%BA%BA%E4%B8%BA%E6%88%91)](https://github.com/ErgeAIA)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=ff6a2b&center=true&vCenter=true&lines=%E6%88%91%E5%85%88%E6%9B%BF%E4%BD%A0%E8%AF%95%E4%B8%80%E9%81%8D%20AI%20%7C%20%E6%88%91%E8%B5%B0%E8%BF%87%E7%9A%84%E5%BC%AF%E8%B7%AF%EF%BC%8C%E4%BD%A0%E4%B8%8D%E5%BF%85%E5%86%8D%E8%B5%B0)](https://github.com/ErgeAIA)
 
 <br/>
 
-`独立开发者` `全栈工程师` `产品经理` `Vibe Coding 实践者` `AI 绘画爱好者`
+`独立开发者` `一人公司实践者` `Vibe Coding 实践者` `ComfyUI 玩家`
 
 </div>
 
@@ -31,11 +31,12 @@
 
 ## 关于我
 
-一个把复杂 AI 工具变成普通人生产力的人。
+我也是个普通人。我先替你试一遍 AI，把踩过的坑变成你能直接用的工具和教程。
 
 - 帮助普通人通过 AI 改变自己 —— **三无分享：无门槛、无套路、无保留**
-- 目前专注：B 站 AI 内容创作 · 全平台自媒体运营 · AI 工具教程体系搭建
+- 目前专注：**30 天挑战进行中：B 站 463 → 3000 粉 · 12 月 27 日起每晚 21:00 直播开发 Avalon**
 - 用 AI 编程工具驱动全栈开发，主力技术栈覆盖 Tauri / Rust / React / Python / ComfyUI
+- 接 AI 工具定制开发 / ComfyUI 工作流搭建，私信或邮件联系
 - 座右铭：**生命不息，折腾不止**
 
 <br/>
@@ -52,7 +53,7 @@
 
 ### [AI Vault](https://ergeaia.github.io/aivault-site)
 
-本地优先的 AI 创作者工作台：统一管理技能、提示词、MCP、ComfyUI 工作流，一键分发到 46+ Agent。
+本地优先的 AI 创作者工作台：统一管理技能、提示词、MCP、ComfyUI 工作流，一键分发到 54+ Agent。
 
 ![Downloads](https://img.shields.io/github/downloads/ErgeAIA/updates-dist/total?style=for-the-badge&color=ffb638)
 
@@ -95,13 +96,13 @@ Vibe Coding 指南站点：专注产品设计、把实现交给 AI，落地为�
 <tr>
 <td width="50%">
 
-### [catapult-cn](https://github.com/ErgeAIA/catapult-cn)
+### [updates-dist](https://github.com/ErgeAIA/updates-dist)
 
-基于 Tauri v2 的 llama.cpp 桌面启动器 —— 无需命令行，从零开始本地大模型对话。
+二哥免费软件及资源更新：AI Vault、ErgeMD 等作品的统一下载与更新入口。
 
-![Stars](https://img.shields.io/github/stars/ErgeAIA/catapult-cn?style=for-the-badge&color=ff6a2b)
-![Updated](https://img.shields.io/github/last-commit/ErgeAIA/catapult-cn?style=for-the-badge&color=c23e12)
-![Downloads](https://img.shields.io/github/downloads/ErgeAIA/catapult-cn/total?style=for-the-badge&color=ffb638)
+![Stars](https://img.shields.io/github/stars/ErgeAIA/updates-dist?style=for-the-badge&color=ff6a2b)
+![Updated](https://img.shields.io/github/last-commit/ErgeAIA/updates-dist?style=for-the-badge&color=c23e12)
+![Downloads](https://img.shields.io/github/downloads/ErgeAIA/updates-dist/total?style=for-the-badge&color=ffb638)
 
 </td>
 <td width="50%">
@@ -205,8 +206,8 @@ Vibe Coding 指南站点：专注产品设计、把实现交给 AI，落地为�
 
 <div align="center">
 
-**[个人主页](https://ergeaia.github.io/)** —— AI 时代的普通人之友<br/>
-一人公司 AI 自媒体 · ErgeMD 软件作者 · 内容创作者<br/><br/>
+**[个人主页](https://ergeaia.github.io/)** —— 我先替你试一遍 AI<br/>
+独立开发者 · AI 工具作者 · B 站 UP 主<br/><br/>
 [![进入主页](https://img.shields.io/badge/进入主页-宝藏二哥AIA-ff6a2b?style=for-the-badge)](https://ergeaia.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-ErgeAIA-4a2c22?style=for-the-badge&logo=github&logoColor=ffb638)](https://github.com/ErgeAIA)
 
@@ -262,7 +263,7 @@ Vibe Coding 指南站点：专注产品设计、把实现交给 AI，落地为�
 <!-- 待替换占位符：
   {用户名}          → ErgeAIA
   {称呼}            → 宝藏二哥AIA
-  {身份标签}        → 独立开发者 / 全栈工程师 / AI绘画爱好者
+  {身份标签}        → 独立开发者 / 一人公司实践者 / Vibe Coding 实践者 / ComfyUI 玩家
   {B站链接}         → https://space.bilibili.com/67221461
   {知乎链接}        → https://www.zhihu.com/people/meli55a/posts
   {公众号名称}      → 宝藏二哥AIA
@@ -271,12 +272,12 @@ Vibe Coding 指南站点：专注产品设计、把实现交给 AI，落地为�
   {项目2链接}       → https://ergeaia.github.io/xieyi/
   {项目3链接}       → https://github.com/ErgeAIA/ErgeMD
   {项目4链接}       → https://github.com/ErgeAIA/ErgeHash
-  {项目5链接}       → https://github.com/ErgeAIA/catapult-cn
+  {项目5链接}       → https://github.com/ErgeAIA/updates-dist
   {项目6链接}       → https://github.com/ErgeAIA/claude-code-bootstrap
   {个人主页}        → https://ergeaia.github.io/
   {品牌语录}        → "我走过的弯路，你不必再走！"
   {座右铭}          → "生命不息，折腾不止"
-  {Slogan}          → "AI 不该有门槛" / "把AI从天边拉到手边"
+  {Slogan}          → "我先替你试一遍 AI"
 
   品牌色（唯一权威来源：ThemeVault themes/opensquilla/ember/palette.md）：
   主 #ff6a2b / hover #ff8047 / deep #c23e12 / secondary #ffb638
