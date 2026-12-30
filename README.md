@@ -20,7 +20,7 @@
 
 [![BILIBILI](https://img.shields.io/badge/BILIBILI-宝藏二哥AIA-f2570f?style=for-the-badge&logo=bilibili&logoColor=white)](https://space.bilibili.com/67221461)
 [![ZHIHU](https://img.shields.io/badge/ZHIHU-宝藏二哥AIA-9e3a08?style=for-the-badge&logo=zhihu&logoColor=white)](https://www.zhihu.com/people/meli55a/posts)
-[![WECHAT](https://img.shields.io/badge/WECHAT-宝藏二哥AIA-7fd66a?style=for-the-badge&logo=wechat&logoColor=white)](mailto:ergeaia@gmail.com)
+[![X](https://img.shields.io/badge/X-@ErgeAIA-3a342d?style=for-the-badge&logo=x&logoColor=ffb380)](https://x.com/ErgeAIA)
 [![EMAIL](https://img.shields.io/badge/EMAIL-ergeaia@gmail.com-9e3a08?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ergeaia@gmail.com)
 
 </div>
@@ -34,7 +34,7 @@
 我也是个普通人。我先替你试一遍 AI，把踩过的坑变成你能直接用的工具和教程。
 
 - 帮助普通人通过 AI 改变自己 —— **三无分享：无门槛、无套路、无保留**
-- 目前专注：**30 天挑战进行中：B 站 463 → 3000 粉 · 12 月 27 日起每晚 21:00 直播开发 Avalon**
+- 目前专注：**30 天公开挑战（12月27日—1月25日）：B 站冲 3000 粉，数据全公开 · 每晚 21:00 直播写代码做工具**
 - 用 AI 编程工具驱动全栈开发，主力技术栈覆盖 Tauri / Rust / React / Python / ComfyUI
 - 接 AI 工具定制开发 / ComfyUI 工作流搭建，私信或邮件联系
 - 座右铭：**生命不息，折腾不止**
