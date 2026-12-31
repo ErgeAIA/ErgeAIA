@@ -96,23 +96,44 @@ Vibe Coding 指南站点：专注产品设计、把实现交给 AI，落地为�
 <tr>
 <td width="50%">
 
-### [updates-dist](https://github.com/ErgeAIA/updates-dist)
+### [ErgeAIA-skills](https://github.com/ErgeAIA/ErgeAIA-skills)
 
-二哥免费软件及资源更新：AI Vault、ErgeMD 等作品的统一下载与更新入口。
+生产级 Agent Skill 合集：AI 编程协作、Skill 工程评测、界面视觉与矢量图形，真实项目打磨验证，可直接安装使用。
 
-![Stars](https://img.shields.io/github/stars/ErgeAIA/updates-dist?style=for-the-badge&color=f2570f)
-![Updated](https://img.shields.io/github/last-commit/ErgeAIA/updates-dist?style=for-the-badge&color=9e3a08)
-![Downloads](https://img.shields.io/github/downloads/ErgeAIA/updates-dist/total?style=for-the-badge&color=ffb380)
+![Stars](https://img.shields.io/github/stars/ErgeAIA/ErgeAIA-skills?style=for-the-badge&color=f2570f)
+![Updated](https://img.shields.io/github/last-commit/ErgeAIA/ErgeAIA-skills?style=for-the-badge&color=9e3a08)
 
 </td>
 <td width="50%">
 
-### [claude-code-bootstrap](https://github.com/ErgeAIA/claude-code-bootstrap)
+### [ThemeVault](https://github.com/ErgeAIA/ThemeVault)
 
-一键拉起 Claude Code 工作环境（Windows PowerShell），可选部署 hooks 工作流。
+精选 UI 主题色板库：收集、规范化、开箱即迁移，含「夜灯晨光」品牌主题与语义令牌。
 
-![Stars](https://img.shields.io/github/stars/ErgeAIA/claude-code-bootstrap?style=for-the-badge&color=f2570f)
-![Updated](https://img.shields.io/github/last-commit/ErgeAIA/claude-code-bootstrap?style=for-the-badge&color=9e3a08)
+![Stars](https://img.shields.io/github/stars/ErgeAIA/ThemeVault?style=for-the-badge&color=f2570f)
+![Updated](https://img.shields.io/github/last-commit/ErgeAIA/ThemeVault?style=for-the-badge&color=9e3a08)
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### [TerminalConfig](https://github.com/ErgeAIA/TerminalConfig)
+
+把 Windows 终端一次性配好：PowerShell、Git Bash 与 WezTerm 三套配置打包，三步装好依赖、接上配置。
+
+![Stars](https://img.shields.io/github/stars/ErgeAIA/TerminalConfig?style=for-the-badge&color=f2570f)
+![Updated](https://img.shields.io/github/last-commit/ErgeAIA/TerminalConfig?style=for-the-badge&color=9e3a08)
+
+</td>
+<td width="50%">
+
+### [织音 · dsh-skills-zhiyin](https://github.com/ErgeAIA/dsh-skills-zhiyin)
+
+DeepSeek Harness 的技能管理插件：安装技能、编成技能包、按需启停，决定模型此刻能看见哪些技能。
+
+![Stars](https://img.shields.io/github/stars/ErgeAIA/dsh-skills-zhiyin?style=for-the-badge&color=f2570f)
+![Updated](https://img.shields.io/github/last-commit/ErgeAIA/dsh-skills-zhiyin?style=for-the-badge&color=9e3a08)
 
 </td>
 </tr>
@@ -234,8 +255,10 @@ Vibe Coding 指南站点：专注产品设计、把实现交给 AI，落地为�
   {项目2链接}       → https://ergeaia.github.io/xieyi/
   {项目3链接}       → https://github.com/ErgeAIA/ErgeMD
   {项目4链接}       → https://github.com/ErgeAIA/ErgeHash
-  {项目5链接}       → https://github.com/ErgeAIA/updates-dist
-  {项目6链接}       → https://github.com/ErgeAIA/claude-code-bootstrap
+  {项目5链接}       → https://github.com/ErgeAIA/ErgeAIA-skills
+  {项目6链接}       → https://github.com/ErgeAIA/ThemeVault
+  {项目7链接}       → https://github.com/ErgeAIA/TerminalConfig
+  {项目8链接}       → https://github.com/ErgeAIA/dsh-skills-zhiyin
   {个人主页}        → https://ergeaia.github.io/
   {品牌语录}        → "我走过的弯路，你不必再走！"
   {座右铭}          → "生命不息，折腾不止"
